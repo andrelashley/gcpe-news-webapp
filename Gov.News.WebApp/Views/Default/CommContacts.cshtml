@@ -85,8 +85,28 @@
                             </span>
                         </div>
                     </div>
-                        }
+                        }       
             </div>
+            @if (ministry.Name == "Public Safety and Solicitor General")
+            {
+                var emergencyContact = new Contact
+                {
+                    FullName = "Media Line",
+                    PhoneNumber = "250-880-6430"
+                };
+
+                <div class="row" style="padding-bottom:10px;">
+                    <div class="col-xs-12 col-sm-4">
+                        <div style="margin-left:25px; color:#2d2d2d;">
+                            Emergency Management BC
+                        </div>
+                    </div>
+
+                    <div class="col-xs-12 col-sm-4">
+                        <partial name="CommContact" model="emergencyContact" />
+                    </div>
+                </div>
+            }
                 }
             }
     <div class="row" style="margin-bottom:20px;padding-bottom:10px;">
