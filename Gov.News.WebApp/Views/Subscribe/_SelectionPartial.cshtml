@@ -1,7 +1,7 @@
 ﻿@using Gov.News.Website.Models.Subscribe
 @model SubscribeViewModel
 
-@if (Model.Selection.MediaDistributionLists != null)
+@* @if (Model.Selection.MediaDistributionLists != null)
 {
     <div id="mediadistributionlists" class="expandable-section collapsed">
         <a name="Media Distribution Lists"></a>
@@ -21,7 +21,7 @@
         </div>
 
     </div>
-}
+} *@
 
 @if (Model.Selection.Ministries != null || Model.Selection.Sectors != null)
 {
@@ -128,7 +128,7 @@
     </div>
 }
 
-@if (Model.Selection.Newsletters != null)
+@* @if (Model.Selection.Newsletters != null)
 {
     <div id="newsletters" class="expandable-section collapsed">
         <a name="newsletters"></a>
@@ -166,7 +166,7 @@
         <a href="#" class="link-button collapse" onclick="">Show Less About Newsletters</a>
 
     </div>
-}
+} *@
 
 @if (Model.Selection != null && Model.Selection.EmailAddress != null)
 {
